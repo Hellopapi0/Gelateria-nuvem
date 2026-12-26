@@ -1,0 +1,499 @@
+<!--
+  Nuvem · Gelateria artesanal — template de página criado por Upward Academy.
+  © 2026 Upward Academy · UPW-NUVEM-P4R1 · licença __UPW_LICENCA__
+  Uso e adaptação para clientes finais permitidos; revenda e redistribuição proibidas (LICENCA.txt).
+  https://app.upwardacademy.com.br/app/templates
+-->
+<!doctype html>
+<html lang="pt-BR" data-upw="UPW-NUVEM-P4R1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuvem · Gelateria artesanal em Pinheiros, São Paulo</title>
+  <meta name="description" content="Gelato de lote pequeno batido toda manhã em Pinheiros: pistache, doce de leite, morango com manjericão, cacau 70% e sorbets veganos. Copinho, casquinha, potes de 500 ml e sabores sob encomenda para eventos.">
+  <meta name="author" content="Upward Academy">
+  <meta name="copyright" content="© 2026 Upward Academy">
+  <meta name="upw-template" content="UPW-NUVEM-P4R1">
+  <meta name="upw-licenca" content="__UPW_LICENCA__">
+  <meta property="og:title" content="Nuvem · Gelateria artesanal em Pinheiros">
+  <meta property="og:description" content="Doze cubas na vitrine, lotes de cinco litros batidos às 9h e potes de 500 ml para levar.">
+  <meta property="og:image" content="img/pistache.webp">
+  <meta name="theme-color" content="#fbf6f0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23dbe5c3'/%3E%3Cpath d='M17 41a9 9 0 0 1 2-17.8 13 13 0 0 1 25 1.3A8.3 8.3 0 0 1 47 41Z' fill='%232a1f19'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebPage","name":"Nuvem · Gelateria artesanal em Pinheiros","creator":{"@type":"Organization","name":"Upward Academy","url":"https://app.upwardacademy.com.br/app/templates"},"copyrightHolder":{"@type":"Organization","name":"Upward Academy"},"identifier":"UPW-NUVEM-P4R1"}
+  </script>
+</head>
+<body>
+
+<a class="pular" href="#sabores">Pular para os sabores</a>
+
+<header class="topo" id="topo">
+  <div class="topo__barra">
+    <a class="marca" href="#inicio" aria-label="Nuvem, voltar ao início">
+      <svg class="marca__nuvem" viewBox="0 0 40 28" aria-hidden="true"><path d="M9 27A8.5 8.5 0 0 1 8 10.1 12 12 0 0 1 31 9.6 8.6 8.6 0 0 1 31.5 27Z"/></svg>
+      <span>nuvem</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#sabores">Sabores</a>
+      <a href="#processo">Como fazemos</a>
+      <a href="#potes">Potes</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#visite">Visite</a>
+    </nav>
+    <a class="botao botao--cacau botao--pequeno topo__cta" href="#" data-whatsapp="Olá! Quero reservar potes de 500 ml na Nuvem.">Reservar potes <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+    <button class="topo__abrir" id="abrir" aria-label="Abrir o menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO: seletor de sabores ============ -->
+  <!-- Os 4 sabores do destaque ficam nos botões .chip-sabor (data-palavra, data-nome, data-nota).
+       As cores de cada sabor estão em css/estilo.css, no bloco "cores de cada sabor do destaque". -->
+  <section class="hero" id="inicio" data-sabor="pistache" aria-labelledby="hero-titulo">
+    <div class="hero__cartao">
+      <div class="hero__topo surge">
+        <span class="tag"><i></i>12 sabores <span class="tag__extra">na vitrine </span>hoje</span>
+        <p class="hero__onde">Gelateria artesanal <span aria-hidden="true">·</span> Pinheiros, São Paulo</p>
+        <div class="hero__contador">
+          <span class="hero__num" aria-hidden="true"><span class="hero__num-n">Nº </span><b id="sabor-num">01</b> / 04</span>
+          <button class="hero__pausa" id="pausa" type="button" aria-pressed="false" aria-label="Pausar a troca automática de sabores">
+            <svg class="icone-pausa" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg>
+            <svg class="icone-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6L12.6 8Z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="sabor">
+        <p class="sabor__palavra surge" aria-hidden="true"><span class="sabor__texto">pistache</span></p>
+
+        <figure class="sabor__foto surge">
+          <div class="sabor__flutua">
+            <div class="sabor__bolha">
+              <img class="is-ativa" data-sabor="pistache" src="img/pistache-800.webp" srcset="img/pistache-800.webp 800w, img/pistache.webp 1600w" sizes="(max-width: 900px) 64vw, 26vw" width="1600" height="1006" fetchpriority="high" alt="Bola de gelato de pistache verde-claro numa casquinha de waffle, sobre fundo escuro">
+              <img data-sabor="morango" src="img/morango-800.webp" srcset="img/morango-800.webp 800w, img/morango.webp 1600w" sizes="(max-width: 900px) 64vw, 26vw" width="1600" height="2000" alt="Casquinhas com gelato de morango cor-de-rosa, morangos cortados e folhas de hortelã num prato sobre fundo rosa">
+              <img data-sabor="cacau" src="img/cacau-800.webp" srcset="img/cacau-800.webp 800w, img/cacau.webp 1600w" sizes="(max-width: 900px) 64vw, 26vw" width="1600" height="2000" alt="Casquinha com uma bola alta de gelato de chocolate escuro contra uma parede clara">
+              <img data-sabor="limao" src="img/limao-800.webp" srcset="img/limao-800.webp 800w, img/limao.webp 1600w" sizes="(max-width: 900px) 64vw, 26vw" width="1600" height="900" alt="Picolé de sorbet de limão-siciliano com rodelas de limão congeladas dentro, no palito de madeira">
+            </div>
+          </div>
+          <figcaption class="sabor__selo" id="sabor-selo">
+            <span class="sabor__selo-tipo" id="selo-tipo">Cremoso · lote das 9h</span>
+            <b class="sabor__selo-nome" id="selo-nome">Pistache torrado</b>
+            <span class="sabor__selo-nota" id="selo-nota">Pasta pura, torrada aqui. O verde é da castanha.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="hero__base">
+        <div class="hero__esq">
+          <div class="seletor surge" role="group" aria-label="Escolha um sabor para ver em destaque">
+            <button class="chip-sabor" type="button" aria-pressed="true" data-sabor="pistache" data-palavra="pistache" data-num="01" data-tipo="Cremoso · lote das 9h" data-nome="Pistache torrado" data-nota="Pasta pura, torrada aqui. O verde é da castanha."><i aria-hidden="true"></i>Pistache<span class="chip-sabor__barra" aria-hidden="true"></span></button>
+            <button class="chip-sabor" type="button" aria-pressed="false" data-sabor="morango" data-palavra="morango" data-num="02" data-tipo="Cremoso · lote das 9h" data-nome="Morango com manjericão" data-nota="Morango de Atibaia e manjericão do vaso da porta."><i aria-hidden="true"></i>Morango<span class="chip-sabor__barra" aria-hidden="true"></span></button>
+            <button class="chip-sabor" type="button" aria-pressed="false" data-sabor="cacau" data-palavra="cacau" data-num="03" data-tipo="Cremoso · lote das 11h" data-nome="Cacau 70%" data-nota="Chocolate 70% do sul da Bahia. Mais amargo que doce."><i aria-hidden="true"></i>Cacau 70%<span class="chip-sabor__barra" aria-hidden="true"></span></button>
+            <button class="chip-sabor" type="button" aria-pressed="false" data-sabor="limao" data-palavra="limão" data-num="04" data-tipo="Sorbet · vegano" data-nome="Limão-siciliano" data-nota="Sorbet sem leite: suco, raspas e açúcar. Vegano."><i aria-hidden="true"></i>Limão<span class="chip-sabor__barra" aria-hidden="true"></span></button>
+          </div>
+
+          <h1 class="hero__titulo surge" id="hero-titulo">Gelato de lote pequeno, batido toda manhã em Pinheiros.</h1>
+
+          <div class="hero__acoes surge">
+            <a class="botao botao--cacau" href="#" data-whatsapp="Olá! Quero fazer um pedido na Nuvem.">Pedir pelo WhatsApp <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+            <p class="hero__endereco"><span class="hero__status" id="status"><i aria-hidden="true"></i><span id="status-texto">Ter a dom, a partir das 12h</span></span><span>Rua dos Pinheiros, 000 · Pinheiros</span></p>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="so-leitor" aria-live="polite" id="sabor-anuncio"></p>
+    </div>
+  </section>
+
+  <!-- ============ FAIXA ============ -->
+  <div class="faixa" aria-hidden="true">
+    <div class="faixa__trilho">
+      <span>pistache</span><span>doce de leite</span><span>morango com manjericão</span><span>cacau 70%</span><span>limão-siciliano</span><span>fior di latte</span><span>jabuticaba</span>
+      <span>pistache</span><span>doce de leite</span><span>morango com manjericão</span><span>cacau 70%</span><span>limão-siciliano</span><span>fior di latte</span><span>jabuticaba</span>
+    </div>
+  </div>
+
+  <!-- ============ SABORES ============ -->
+  <section class="secao" id="sabores">
+    <div class="wrap">
+      <div class="cabeca cabeca--lado">
+        <div>
+          <p class="rotulo revela"><span class="rotulo__num">01</span>Sabores</p>
+          <h2 class="titulo revela">Doze cubas na vitrine. <span class="leve">Metade muda com a estação.</span></h2>
+        </div>
+        <p class="cabeca__texto revela">Seis sabores fixos e seis que acompanham a feira: em dezembro tem jabuticaba e manga com maracujá. Prove até dois na colherinha antes de escolher.</p>
+      </div>
+
+      <div class="cardapio-barra revela">
+        <div class="filtros" role="group" aria-label="Filtrar sabores">
+          <button class="filtro" type="button" aria-pressed="true" data-filtro="todos">Todos</button>
+          <button class="filtro" type="button" aria-pressed="false" data-filtro="cremoso">Cremosos</button>
+          <button class="filtro" type="button" aria-pressed="false" data-filtro="sorbet">Sorbets</button>
+          <button class="filtro" type="button" aria-pressed="false" data-filtro="vegano">Veganos</button>
+        </div>
+        <p class="cardapio-conta" id="conta" aria-live="polite">12 sabores</p>
+      </div>
+
+      <div class="sabores">
+        <div class="sabores__lado">
+          <ul class="cardapio" id="cardapio">
+            <li class="item revela" data-tipos="cremoso" style="--c1: #d3dfae; --c2: #7c9141;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Pistache torrado</h3><p>Pasta pura de pistache, torrada aqui. Sem corante.</p></div>
+              <span class="item__tipo">Cremoso</span>
+            </li>
+            <li class="item revela" data-tipos="cremoso" style="--c1: #ebcb9f; --c2: #a8732f;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Doce de leite</h3><p>Doce de leite mineiro de tacho, com flor de sal.</p></div>
+              <span class="item__tipo">Cremoso</span>
+            </li>
+            <li class="item revela" data-tipos="cremoso" style="--c1: #f7f0e3; --c2: #cdbda3;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Fior di latte</h3><p>Só leite fresco, creme e açúcar. O teste de toda gelateria.</p></div>
+              <span class="item__tipo">Cremoso</span>
+            </li>
+            <li class="item revela" data-tipos="cremoso" style="--c1: #7a4b37; --c2: #3e2218;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Cacau 70%</h3><p>Chocolate 70% do sul da Bahia, mais amargo que doce.</p></div>
+              <span class="item__tipo">Cremoso</span>
+            </li>
+            <li class="item revela" data-tipos="cremoso" style="--c1: #f4bcc4; --c2: #c04a5f;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Morango com manjericão</h3><p>Morango de Atibaia batido com folhas frescas de manjericão.</p></div>
+              <span class="item__tipo">Cremoso</span>
+            </li>
+            <li class="item revela" data-tipos="cremoso" style="--c1: #b98f70; --c2: #6a432a;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Café coado</h3><p>Café especial da Mantiqueira, coado de manhã e batido frio.</p></div>
+              <span class="item__tipo">Cremoso</span>
+            </li>
+            <li class="item revela" data-tipos="cremoso" style="--c1: #f3e5c6; --c2: #c94a57;">
+              <span class="item__bola item__bola--calda" aria-hidden="true"></span>
+              <div><h3>Queijo com goiabada</h3><p>Base de queijo fresco com calda de goiabada cascão.</p></div>
+              <span class="item__tipo">Cremoso</span>
+            </li>
+            <li class="item revela" data-tipos="sorbet vegano" style="--c1: #f6e9a4; --c2: #b19b1c;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Limão-siciliano</h3><p>Suco, raspas e açúcar. Sem leite, bem azedinho.</p></div>
+              <span class="item__tipo">Sorbet · vegano</span>
+            </li>
+            <li class="item revela" data-tipos="sorbet vegano" style="--c1: #f9c975; --c2: #c47f12;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Manga com maracujá</h3><p>Manga palmer madura e polpa de maracujá azedo.</p></div>
+              <span class="item__tipo">Sorbet · vegano</span>
+            </li>
+            <li class="item revela" data-tipos="sorbet vegano" style="--c1: #6b3459; --c2: #2f1228;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Jabuticaba</h3><p>Fruta inteira batida com a casca, de Sabará. Só na safra.</p></div>
+              <span class="item__tipo">Sorbet · vegano</span>
+            </li>
+            <li class="item revela" data-tipos="vegano" style="--c1: #f1e6d7; --c2: #a8865f;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Coco queimado</h3><p>Leite de coco e coco tostado no forno até dourar.</p></div>
+              <span class="item__tipo">Vegano · coco</span>
+            </li>
+            <li class="item revela" data-tipos="vegano" style="--c1: #dcb88d; --c2: #8a5d31;">
+              <span class="item__bola" aria-hidden="true"></span>
+              <div><h3>Amendoim com caju</h3><p>Pasta de amendoim torrado e leite de castanha-de-caju.</p></div>
+              <span class="item__tipo">Vegano · castanha</span>
+            </li>
+          </ul>
+
+          <ul class="precos revela" aria-label="Preços">
+            <li><span>1 sabor</span><b>R$ 16</b></li>
+            <li><span>2 sabores</span><b>R$ 24</b></li>
+            <li><span>3 sabores</span><b>R$ 30</b></li>
+            <li><span>Casquinha feita aqui</span><b>+ R$ 3</b></li>
+          </ul>
+          <p class="precos__nota revela">Copinho ou casquinha, mesmo preço. Valores de exemplo: ajuste no arquivo antes de publicar.</p>
+        </div>
+
+        <aside class="quadro revela" aria-labelledby="quadro-titulo">
+          <div class="quadro__topo">
+            <h3 class="quadro__titulo" id="quadro-titulo">Sabores do dia</h3>
+            <span class="quadro__data" id="quadro-data">Hoje</span>
+          </div>
+          <ol class="quadro__lista">
+            <li><span>Pistache</span><em>lote das 9h</em></li>
+            <li><span>Jabuticaba</span><em>só na safra</em></li>
+            <li><span>Morango + manjericão</span><em>lote das 9h</em></li>
+            <li><span>Manga + maracujá</span><em>novo</em></li>
+            <li><span>Queijo + goiabada</span><em>lote das 11h</em></li>
+            <li><span>Café coado</span><em>lote das 11h</em></li>
+            <li><span>Coco queimado</span><em>vegano</em></li>
+            <li class="is-acabando"><span>Doce de leite</span><em>acabando</em></li>
+          </ol>
+          <p class="quadro__nota">Quadro trocado todo dia às 11h50.<br>Quando a cuba acaba, só amanhã.</p>
+          <a class="botao botao--limao botao--cheio" href="#" data-whatsapp="Olá! Quais sabores ainda tem na vitrine da Nuvem agora?">Perguntar o que ainda tem <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMO FAZEMOS ============ -->
+  <section class="secao secao--painel" id="processo">
+    <div class="wrap">
+      <div class="cabeca cabeca--lado">
+        <div>
+          <p class="rotulo revela"><span class="rotulo__num">02</span>Como fazemos</p>
+          <h2 class="titulo revela">Um dia de gelato, <span class="leve">das 7h às 22h.</span></h2>
+        </div>
+        <p class="cabeca__texto revela">Gelato não é sorvete de massa: leva menos ar, menos gordura e é servido menos gelado. Por isso o sabor aparece primeiro e a textura fica densa.</p>
+      </div>
+
+      <ol class="linha-dia">
+        <li class="hora revela">
+          <span class="hora__ponto" aria-hidden="true"></span>
+          <span class="hora__h">07h</span>
+          <h3>A base da véspera</h3>
+          <p>Leite e creme de uma fazenda de Cruzília, MG, aquecidos a 85 °C ontem à tarde. Descansaram 12 horas a 4 °C.</p>
+        </li>
+        <li class="hora revela">
+          <span class="hora__ponto" aria-hidden="true"></span>
+          <span class="hora__h">09h</span>
+          <h3>Lotes de cinco litros</h3>
+          <p>A batedeira vertical trabalha nove minutos por lote, com pouco ar. Cada sabor ganha uma plaquinha com a hora em que saiu.</p>
+        </li>
+        <li class="hora revela">
+          <span class="hora__ponto" aria-hidden="true"></span>
+          <span class="hora__h">12h</span>
+          <h3>Vitrine a −12 °C</h3>
+          <p>Mais quente que o freezer de casa, para o gelato ficar macio. Servimos com espátula, que espalha em vez de apertar.</p>
+        </li>
+        <li class="hora revela">
+          <span class="hora__ponto" aria-hidden="true"></span>
+          <span class="hora__h">22h</span>
+          <h3>Nada passa de dois dias</h3>
+          <p>A cuba que completa 48 horas sai da vitrine. Por isso o quadro muda e às vezes um sabor acaba às 16h.</p>
+        </li>
+      </ol>
+
+      <div class="oficio">
+        <figure class="oficio__foto revela">
+          <img src="img/vitrine-800.webp" srcset="img/vitrine-800.webp 800w, img/vitrine.webp 1600w" sizes="(max-width: 980px) 92vw, 56vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Vitrine de gelato com cubas de pistache, frutas vermelhas, creme, chocolate e caramelo, cada uma com a sua espátula">
+          <figcaption class="chip">Cada cuba com a sua espátula</figcaption>
+        </figure>
+        <ul class="numeros">
+          <li class="numero numero--pistache revela"><b>5 L</b><span>por lote, para nada ficar parado</span></li>
+          <li class="numero numero--morango revela"><b>−12 °C</b><span>na vitrine, contra −18 °C do freezer</span></li>
+          <li class="numero numero--limao revela"><b>25%</b><span>de ar no gelato. O de massa passa de 80%</span></li>
+          <li class="numero numero--cacau revela"><b>0</b><span>corante ou aroma artificial</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ POTES ============ -->
+  <section class="secao" id="potes">
+    <div class="wrap">
+      <div class="potes revela">
+        <div class="potes__texto">
+          <p class="rotulo"><span class="rotulo__num">03</span>Para levar</p>
+          <h2 class="titulo">Meio litro <span class="leve">para o freezer de casa.</span></h2>
+          <p class="potes__lead">O mesmo gelato da vitrine, prensado no pote na hora do pedido. Até dois sabores por pote, tampa de papel e etiqueta com a data do lote.</p>
+          <ul class="potes__lista">
+            <li><span>Pote de 500 ml</span><b>R$ 64</b></li>
+            <li><span>3 potes + bolsa térmica</span><b>R$ 179</b></li>
+            <li><span>Validade no freezer, fechado</span><b>2 meses</b></li>
+          </ul>
+          <div class="acoes">
+            <a class="botao botao--cacau" href="#" data-whatsapp="Olá! Quero reservar potes de 500 ml na Nuvem. Quais sabores tem hoje?">Reservar potes <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+            <p class="potes__dica">Dica: tire do freezer 10 minutos antes de servir.</p>
+          </div>
+        </div>
+
+        <div class="potes__arte" aria-hidden="true">
+          <svg class="pote pote--tras" viewBox="0 0 260 230">
+            <path class="pote__corpo" d="M28 70h204l-18 134a14 14 0 0 1-14 14H60a14 14 0 0 1-14-14Z"/>
+            <path class="pote__sombra-lado" d="M204 72h26l-17 132a13 13 0 0 1-13 13h-8Z"/>
+            <path class="pote__rotulo" style="fill: #e8d6c4" d="M33 104h194l-8 66H41Z"/>
+            <text class="pote__marca" x="130" y="141" text-anchor="middle">nuvem</text>
+            <text class="pote__sabor" x="130" y="160" text-anchor="middle">cacau 70% · 500 ml</text>
+            <rect class="pote__tampa" x="16" y="44" width="228" height="30" rx="13"/>
+            <rect class="pote__tampa" x="38" y="32" width="184" height="18" rx="9"/>
+          </svg>
+          <div class="pote-flutua">
+            <svg class="pote pote--frente" viewBox="0 0 260 230">
+              <path class="pote__corpo" d="M28 70h204l-18 134a14 14 0 0 1-14 14H60a14 14 0 0 1-14-14Z"/>
+              <path class="pote__sombra-lado" d="M204 72h26l-17 132a13 13 0 0 1-13 13h-8Z"/>
+              <path class="pote__rotulo" style="fill: #c9d8a4" d="M33 104h194l-8 66H41Z"/>
+              <text class="pote__marca" x="130" y="141" text-anchor="middle">nuvem</text>
+              <text class="pote__sabor" x="130" y="160" text-anchor="middle">pistache · 500 ml</text>
+              <rect class="pote__tampa" x="16" y="44" width="228" height="30" rx="13"/>
+              <rect class="pote__tampa" x="38" y="32" width="184" height="18" rx="9"/>
+            </svg>
+          </div>
+          <span class="pote-sombra"></span>
+          <span class="potes__selo">lote<br><b>09h</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EVENTOS ============ -->
+  <section class="secao secao--colada" id="eventos">
+    <div class="wrap">
+      <div class="cabeca cabeca--lado">
+        <div>
+          <p class="rotulo revela"><span class="rotulo__num">04</span>Eventos</p>
+          <h2 class="titulo revela">Um sabor criado <span class="leve">para o seu evento.</span></h2>
+        </div>
+        <p class="cabeca__texto revela">Casamentos, aniversários e eventos de empresa. Levamos o carrinho com quatro cubas, a espátula e quem serve.</p>
+      </div>
+
+      <div class="bento">
+        <figure class="bento__item bento__item--a revela">
+          <img src="img/eventos-800.webp" srcset="img/eventos-800.webp 800w, img/eventos.webp 1600w" sizes="(max-width: 980px) 92vw, 58vw" width="1600" height="1066" loading="lazy" decoding="async" alt="Casquinhas de gelato decoradas com flores comestíveis e mirtilos, espalhadas sobre papel manteiga">
+          <figcaption><span class="rotulo rotulo--claro">Casamentos e festas</span><b>Carrinho com 4 sabores e casquinhas feitas aqui</b></figcaption>
+        </figure>
+        <div class="bento__item bento__item--b revela">
+          <span class="rotulo">Sabor sob medida</span>
+          <p>Criamos um sabor com o nome do casal ou da marca. Você prova três versões antes e escolhe uma.</p>
+          <ul class="mini-lista">
+            <li><span>Até 80 convidados</span><b>R$ 2.400</b></li>
+            <li><span>Pessoa extra</span><b>R$ 26</b></li>
+            <li><span>Antecedência</span><b>3 semanas</b></li>
+          </ul>
+          <a class="botao botao--cacau botao--cheio" href="#" data-whatsapp="Olá! Quero um orçamento de gelato para um evento. Data e número de convidados:">Pedir orçamento <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        </div>
+        <figure class="bento__item bento__item--c revela">
+          <img src="img/tigelinhas-800.webp" srcset="img/tigelinhas-800.webp 800w, img/tigelinhas.webp 1600w" sizes="(max-width: 980px) 92vw, 34vw" width="1600" height="1066" loading="lazy" decoding="async" alt="Cinco copinhos de gelato enfileirados sobre fundo branco: baunilha, chocolate, azul, creme com pedaços e morango">
+          <figcaption><span class="rotulo rotulo--claro">Para festas</span><b>Copinhos de 80 ml, a partir de 100 unidades</b><span>R$ 9 cada</span></figcaption>
+        </figure>
+        <div class="bento__item bento__item--d revela">
+          <span class="rotulo">Degustação</span>
+          <b class="bento__grande">3</b>
+          <p>versões do seu sabor para provar na loja, sem custo, três semanas antes da data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DÚVIDAS ============ -->
+  <section class="secao secao--painel" id="duvidas">
+    <div class="wrap duvidas">
+      <div class="duvidas__cabeca">
+        <p class="rotulo revela"><span class="rotulo__num">05</span>Dúvidas</p>
+        <h2 class="titulo revela">Antes de escolher <span class="leve">o sabor.</span></h2>
+        <figure class="duvidas__foto revela">
+          <img src="img/boleador-800.webp" srcset="img/boleador-800.webp 800w, img/boleador.webp 1600w" sizes="(max-width: 980px) 92vw, 34vw" width="1600" height="2400" loading="lazy" decoding="async" alt="Boleador de metal tirando uma bola de gelato de creme de uma cuba, com um pano listrado ao lado">
+          <figcaption class="chip">Fior di latte, lote das 9h</figcaption>
+        </figure>
+      </div>
+      <div class="faq revela">
+        <details open>
+          <summary>Posso provar antes de escolher?</summary>
+          <div class="faq__resposta"><p>Pode. Até dois sabores na colherinha, sem pressa. Se a fila estiver grande, a gente sugere pela vitrine.</p></div>
+        </details>
+        <details>
+          <summary>Tem opção sem leite?</summary>
+          <div class="faq__resposta"><p>Tem. Os sorbets de fruta e os cremosos veganos (coco queimado e amendoim com caju) não levam leite nem ovo. Os outros levam leite integral fresco; não fazemos versão zero lactose.</p></div>
+        </details>
+        <details>
+          <summary>Vocês fazem gelato sem açúcar?</summary>
+          <div class="faq__resposta"><p>Não. No gelato, o açúcar segura a textura e impede que vire gelo. Os sorbets de limão e de jabuticaba são os menos doces da vitrine.</p></div>
+        </details>
+        <details>
+          <summary>Quanto tempo o pote de 500 ml aguenta?</summary>
+          <div class="faq__resposta"><p>Dois meses no freezer de casa, fechado. Depois de aberto, o ideal é terminar em uma semana. Tire 10 minutos antes de servir.</p></div>
+        </details>
+        <details>
+          <summary>Vocês entregam?</summary>
+          <div class="faq__resposta"><p>Os potes vão pelos apps de entrega num raio de 5 km. Encomendas grandes saem em caixa térmica com gelo seco, com frete combinado.</p></div>
+        </details>
+        <details>
+          <summary>Com quanto tempo encomendo para um evento?</summary>
+          <div class="faq__resposta"><p>Três semanas para um sabor exclusivo, com a degustação incluída. Com os sabores da casa, uma semana basta. Reservamos a data com 30% de sinal.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISITE ============ -->
+  <section class="secao" id="visite">
+    <div class="wrap visite">
+      <figure class="visite__foto revela">
+        <img src="img/jardim-800.webp" srcset="img/jardim-800.webp 800w, img/jardim.webp 1600w" sizes="(max-width: 980px) 92vw, 40vw" width="1600" height="2016" loading="lazy" decoding="async" alt="Casquinha com gelato de frutas vermelhas e um canudinho rosa, segurada diante de folhagens verdes e flores vermelhas">
+        <figcaption class="chip">Mesinhas na calçada, à sombra</figcaption>
+      </figure>
+
+      <div class="visite__texto">
+        <p class="rotulo revela"><span class="rotulo__num">06</span>Endereço e horário</p>
+        <h2 class="titulo revela">Rua dos Pinheiros, <span class="leve">com mesinha na calçada.</span></h2>
+        <dl class="dados revela">
+          <div><dt class="rotulo">Endereço</dt><dd>Rua dos Pinheiros, 000 · Pinheiros, São Paulo · SP<br><span class="dados__nota">7 minutos a pé do metrô Faria Lima</span></dd></div>
+          <div><dt class="rotulo">Contato</dt><dd><a href="#" data-whatsapp="Olá! Tenho uma dúvida sobre a Nuvem.">(11) 96418-2735</a> · <a href="https://instagram.com/" target="_blank" rel="noopener">@nuvem.gelato</a></dd></div>
+        </dl>
+        <div class="horario revela">
+          <div class="horario__topo"><span class="rotulo">Horário</span><span class="tag tag--viva" id="agora"><i></i>Aberto hoje</span></div>
+          <ul class="horario__lista">
+            <li data-dia="1"><span>Segunda</span><b>Fechado</b></li>
+            <li data-dia="2"><span>Terça a quinta</span><b>12h – 22h</b></li>
+            <li data-dia="5"><span>Sexta e sábado</span><b>12h – 23h</b></li>
+            <li data-dia="0"><span>Domingo</span><b>12h – 21h</b></li>
+          </ul>
+        </div>
+        <div class="acoes revela">
+          <a class="botao botao--cacau" href="#" data-whatsapp="Olá! Quero fazer um pedido na Nuvem.">Pedir pelo WhatsApp <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+          <a class="botao botao--linha" href="https://maps.google.com/?q=Rua+dos+Pinheiros+Pinheiros+São+Paulo" target="_blank" rel="noopener">Abrir no mapa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="final" aria-labelledby="titulo-final">
+    <div class="final__cartao revela">
+      <span class="final__bolha final__bolha--a" aria-hidden="true"></span>
+      <span class="final__bolha final__bolha--b" aria-hidden="true"></span>
+      <span class="final__bolha final__bolha--c" aria-hidden="true"></span>
+      <p class="rotulo rotulo--claro">Hoje até as 22h</p>
+      <h2 class="final__titulo" id="titulo-final">Passa aqui antes que o pistache acabe.</h2>
+      <p class="final__texto">Ou reserve pelo WhatsApp: separamos o seu pote de 500 ml e ele fica no freezer até você chegar.</p>
+      <div class="final__acoes">
+        <a class="botao botao--creme" href="#" data-whatsapp="Olá! Quero reservar um pote de 500 ml de pistache na Nuvem.">Reservar um pote <span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <a class="botao botao--vazado" href="#sabores">Ver os sabores</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape" data-upw="UPW-NUVEM-P4R1">
+  <div class="wrap rodape__grade">
+    <div>
+      <a class="marca" href="#inicio"><svg class="marca__nuvem" viewBox="0 0 40 28" aria-hidden="true"><path d="M9 27A8.5 8.5 0 0 1 8 10.1 12 12 0 0 1 31 9.6 8.6 8.6 0 0 1 31.5 27Z"/></svg><span>nuvem</span></a>
+      <p class="rodape__frase">Gelateria artesanal, potes de 500 ml e sabores para eventos.<br>Rua dos Pinheiros, 000 · Pinheiros · SP</p>
+    </div>
+    <div class="rodape__col">
+      <span class="rotulo">Horário</span>
+      <p>Ter a qui · 12h–22h<br>Sex e sáb · 12h–23h<br>Dom · 12h–21h</p>
+    </div>
+    <nav class="rodape__col" aria-label="Rodapé">
+      <span class="rotulo">Navegar</span>
+      <a href="#sabores">Sabores</a><a href="#potes">Potes</a><a href="#eventos">Eventos</a><a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="rodape__col">
+      <span class="rotulo">Redes</span>
+      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="#" data-whatsapp="Olá! Vim pelo site da Nuvem.">WhatsApp</a>
+    </div>
+  </div>
+  <div class="wrap rodape__base">
+    <span>© <span id="ano">2026</span> Nuvem · Marca fictícia de demonstração, com dados ilustrativos.</span>
+    <span>Criada por <a href="https://app.upwardacademy.com.br/app/templates" target="_blank" rel="noopener">Upward Academy</a></span>
+  </div>
+  <p class="rodape__marca" aria-hidden="true">nuvem</p>
+</footer>
+
+<a class="zap-flutuante" href="#" data-whatsapp="Olá! Vim pelo site da Nuvem." aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.4Z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>

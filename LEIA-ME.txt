@@ -1,0 +1,25 @@
+NUVEM · GELATERIA ARTESANAL — como usar esta página
+Template UPW-NUVEM-P4R1 · licença __UPW_LICENCA__ · © 2026 Upward Academy
+
+1. ABRIR: dê dois cliques em index.html. Funciona sem instalar nada.
+2. WHATSAPP: abra js/main.js e troque o número em NEGOCIO.whatsapp (só números, com 55 e DDD).
+   As mensagens de cada botão estão no próprio index.html, no atributo data-whatsapp.
+3. SELETOR DE SABORES (topo da página): os quatro sabores em destaque são os botões .chip-sabor no index.html.
+   Em cada botão: data-palavra (a palavra gigante), data-nome, data-tipo e data-nota (o selo ao lado da foto).
+   A foto de cada sabor fica dentro de .sabor__bolha, com o mesmo data-sabor do botão.
+   As cores de fundo e da palavra de cada sabor estão em css/estilo.css, no bloco "cores de cada sabor do destaque".
+   A troca automática leva 6,5 s por sabor (animation "encher" no CSS) e para com o mouse em cima,
+   com o foco nos botões, pelo botão de pausa e para quem ativa "reduzir movimento" no sistema.
+4. CARDÁPIO: cada sabor é um <li class="item"> na seção "Sabores". O filtro usa data-tipos
+   (cremoso, sorbet, vegano; um sabor pode ter mais de um). A cor da bolinha fica em --c1 e --c2.
+5. SABORES DO DIA: o quadro escuro ao lado do cardápio. A data é preenchida sozinha; os sabores e
+   as etiquetas (lote das 9h, acabando...) você troca no index.html.
+6. PREÇOS: copinho, casquinha, potes e eventos estão no index.html. Os valores são de exemplo.
+7. HORÁRIO: troque em NEGOCIO.horario (js/main.js) e na lista da seção "Endereço e horário".
+   O site mostra sozinho "Aberto agora" ou "Fechado agora" e destaca o dia de hoje.
+8. CORES E FONTES: no começo de css/estilo.css (bloco :root). O acento forte é --framboesa.
+9. FOTOS: ficam em img/. Para trocar, salve a sua com o mesmo nome (ex.: img/pistache.webp e img/pistache-800.webp).
+   Use fotos reais da sua gelateria sempre que puder.
+10. PUBLICAR: envie a pasta inteira para a sua hospedagem (Hostinger, Netlify, Vercel...).
+
+Criada por Upward Academy · https://app.upwardacademy.com.br/app/templates

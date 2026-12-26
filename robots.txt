@@ -1,0 +1,3 @@
+# Nuvem · UPW-NUVEM-P4R1 · licença __UPW_LICENCA__
+User-agent: *
+Allow: /
