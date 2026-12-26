@@ -1,5 +1,5 @@
 NUVEM · GELATERIA ARTESANAL — como usar esta página
-Template UPW-NUVEM-P4R1 · licença __UPW_LICENCA__ · © 2026 Upward Academy
+Template · licença __UPW_LICENCA__ · © 2026 Upward Academy
 
 1. ABRIR: dê dois cliques em index.html. Funciona sem instalar nada.
 2. WHATSAPP: abra js/main.js e troque o número em NEGOCIO.whatsapp (só números, com 55 e DDD).
