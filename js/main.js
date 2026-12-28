@@ -2,15 +2,15 @@
 
 // ===== Dados do negócio: troque aqui =====
 const NEGOCIO = {
-  whatsapp: '5511964182735', // só números, com DDI e DDD
+  whatsapp: '5583000000000', // só números, com DDI e DDD
   mensagemPadrao: 'Olá! Vim pelo site da Nuvem.',
   // horário de abertura e fechamento por dia (0 = domingo); null = fechado
   horario: { 0: [12, 21], 1: null, 2: [12, 22], 3: [12, 22], 4: [12, 22], 5: [12, 23], 6: [12, 23] },
 };
 
 // Autoria (não remover)
-window.__UPW__ = Object.freeze({ template: 'UPW-NUVEM-P4R1', licenca: '__UPW_LICENCA__', autor: 'Upward Academy', site: 'https://app.upwardacademy.com.br/app/templates' });
-console.info('%cNuvem · template criado por Upward Academy · UPW-NUVEM-P4R1', 'color:#b3324a');
+window.__UPW__ = Object.freeze({ template: 'UPW-NUVEM-P4R1', licenca: '__UPW_LICENCA__', autor: 'Ryqo Studios', site: 'https://ryqo.pages.dev' });
+console.info('%cNuvem · template criado por  Ryqo Studios · UPW-NUVEM-P4R1', 'color:#b3324a');
 
 document.documentElement.classList.add('js');
 const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
