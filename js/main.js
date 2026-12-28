@@ -9,8 +9,8 @@ const NEGOCIO = {
 };
 
 // Autoria (não remover)
-window.__UPW__ = Object.freeze({ template: 'UPW-NUVEM-P4R1', licenca: '__UPW_LICENCA__', autor: 'Ryqo Studios', site: 'https://ryqo.pages.dev' });
-console.info('%cNuvem · template criado por  Ryqo Studios · UPW-NUVEM-P4R1', 'color:#b3324a');
+window.__UPW__ = Object.freeze({ template: 'UPW-NUVEM-P4R1', licenca: '__RYQ_LICENCA__', autor: 'Ryqo Studios', site: 'https://ryqo.pages.dev' });
+console.info('%cNuvem · template criado por  Ryqo Studios · RYQ-NUVEM-P4R1', 'color:#b3324a');
 
 document.documentElement.classList.add('js');
 const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
