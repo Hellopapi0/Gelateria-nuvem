@@ -1,5 +1,5 @@
 NUVEM · GELATERIA ARTESANAL — como usar esta página
-Template · licença __UPW_LICENCA__ · © 2026 Upward Academy
+Template · 
 
 1. ABRIR: dê dois cliques em index.html. Funciona sem instalar nada.
 2. WHATSAPP: abra js/main.js e troque o número em NEGOCIO.whatsapp (só números, com 55 e DDD).
@@ -22,4 +22,4 @@ Template · licença __UPW_LICENCA__ · © 2026 Upward Academy
    Use fotos reais da sua gelateria sempre que puder.
 10. PUBLICAR: envie a pasta inteira para a sua hospedagem (Hostinger, Netlify, Vercel...).
 
-Criada por Upward Academy · https://app.upwardacademy.com.br/app/templates
+Adaptado por Ryqo Studios · https://ryqo.pages.dev
